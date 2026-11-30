@@ -1,10 +1,10 @@
 # AutoCOCVN Official OTA Update Repository
 
-- **Latest Version**: `v6.1.0`
-- **Updated At**: `2026-11-28 15:29:12`
+- **Latest Version**: `v6.1.1`
+- **Updated At**: `2026-11-30 09:55:57`
 
 ### Nội dung cập nhật (VI)
-Hỗ trợ nâng cấp Pet, Firecracker Tower, Spiky Tower, Squad Barracks và 12 đội hình Squad; tối ưu nâng tường và tự bỏ qua mục đang khóa; kết hợp đổi 2 làng với đổi tài khoản/dừng khi đầy kho; bổ sung tốc độ farm/giờ và đổi tên tài khoản trực tiếp; sửa lỗi tự dừng lúc khởi động và tối ưu Làng Đêm.
+Cho phép nhập trực tiếp số lần nâng cấp (Công trình, Tướng, Lính, Pet); đồng bộ tùy chọn đổi tài khoản khi hết lượt Kinh Đô sang mục Đổi Tài Khoản; gọn giao diện cài đặt Kinh Đô; bổ sung hỗ trợ tặng lính mới và cải thiện độ ổn định.
 
 ### Update Notes (EN)
-Support upgrading Pets, Firecracker Tower, Spiky Tower, Squad Barracks, and 12 Squads; smarter wall upgrades and skip locked items; combine 2-village switching with full-storage account switch/auto-stop; add hourly farm rate and inline account rename; fix startup stop issue and Night Village improvements.
+Allow directly typing upgrade counts (Buildings, Heroes, Troops, Pets); move Clan Capital account-switching option to the Account Switch tab; simplify Clan Capital settings UI; support donating new troop and general stability improvements.
