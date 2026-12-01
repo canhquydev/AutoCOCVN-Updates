@@ -1,10 +1,10 @@
 # AutoCOCVN Official OTA Update Repository
 
-- **Latest Version**: `v6.1.1`
-- **Updated At**: `2026-11-30 09:55:57`
+- **Latest Version**: `v6.2.0`
+- **Updated At**: `2026-12-01 14:14:43`
 
 ### Nội dung cập nhật (VI)
-Cho phép nhập trực tiếp số lần nâng cấp (Công trình, Tướng, Lính, Pet); đồng bộ tùy chọn đổi tài khoản khi hết lượt Kinh Đô sang mục Đổi Tài Khoản; gọn giao diện cài đặt Kinh Đô; bổ sung hỗ trợ tặng lính mới và cải thiện độ ổn định.
+Bổ sung chọn hướng tấn công tự động (theo Nhà Chính, Tài Nguyên hoặc kết hợp); nâng cấp chế độ Chỉ cho lính: tự động đi farm khi hết tài nguyên; giữ cộng dồn thống kê phiên khi dừng và chạy lại; cho phép đặt 0 trận để đổi tài khoản ngay; sửa lỗi nhảy cấu hình khi đổi tài khoản đa giả lập.
 
 ### Update Notes (EN)
-Allow directly typing upgrade counts (Buildings, Heroes, Troops, Pets); move Clan Capital account-switching option to the Account Switch tab; simplify Clan Capital settings UI; support donating new troop and general stability improvements.
+Add automatic attack direction selection (by Town Hall, Resources, or combined); upgrade Donate-Only mode to auto-farm when out of resources; preserve cumulative session stats across stop/start; allow 0 battles for instant account switching; fix profile reset issue during multi-emulator account rotation.
