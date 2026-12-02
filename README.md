@@ -1,10 +1,10 @@
 # AutoCOCVN Official OTA Update Repository
 
-- **Latest Version**: `v6.2.0`
-- **Updated At**: `2026-12-01 14:14:43`
+- **Latest Version**: `v6.2.1`
+- **Updated At**: `2026-12-02 12:02:28`
 
 ### Nội dung cập nhật (VI)
-Bổ sung chọn hướng tấn công tự động (theo Nhà Chính, Tài Nguyên hoặc kết hợp); nâng cấp chế độ Chỉ cho lính: tự động đi farm khi hết tài nguyên; giữ cộng dồn thống kê phiên khi dừng và chạy lại; cho phép đặt 0 trận để đổi tài khoản ngay; sửa lỗi nhảy cấu hình khi đổi tài khoản đa giả lập.
+Bổ sung tính năng nhập và đánh theo Combo tùy chọn; cải thiện độ ổn định khi tự động nâng cấp tường.
 
 ### Update Notes (EN)
-Add automatic attack direction selection (by Town Hall, Resources, or combined); upgrade Donate-Only mode to auto-farm when out of resources; preserve cumulative session stats across stop/start; allow 0 battles for instant account switching; fix profile reset issue during multi-emulator account rotation.
+Add Custom Combo import and attack support; improve stability when auto-upgrading walls.
