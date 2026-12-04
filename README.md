@@ -1,10 +1,10 @@
 # AutoCOCVN Official OTA Update Repository
 
-- **Latest Version**: `v6.2.3`
-- **Updated At**: `2026-12-03 13:13:57`
+- **Latest Version**: `v6.2.4`
+- **Updated At**: `2026-12-04 11:10:11`
 
 ### Nội dung cập nhật (VI)
-Tạm tắt cơ chế tự động tắt nâng tường để giữ ổn định nâng tường liên tục.
+Thêm tính năng xuất và nhập mã cấu hình để chia sẻ với cộng đồng; sửa đường dẫn trang tạo combo; cải thiện giao diện thư viện combo và nút thao tác.
 
 ### Update Notes (EN)
-Temporarily disable automatic wall upgrade shutoff to keep wall upgrades running reliably.
+Add config code export and import for community sharing; fix combo builder link; improve combo library UI and action buttons.
