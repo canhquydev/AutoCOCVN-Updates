@@ -1,10 +1,10 @@
 # AutoCOCVN Official OTA Update Repository
 
-- **Latest Version**: `v7.0.1`
-- **Updated At**: `2026-12-31 19:52:49`
+- **Latest Version**: `v7.0.2`
+- **Updated At**: `2026-12-31 21:00:06`
 
 ### Nội dung cập nhật (VI)
-Sửa lỗi không nhận diện được nút chuyển nhà trên màn hình độ phân giải nhỏ (1280x720); khắc phục lỗi kết nối khi mạng chập chờn gây không quét hoặc không thả được lính; cải thiện độ ổn định.
+Tối ưu tốc độ truyền dữ liệu giúp quét và thả lính ổn định hơn khi mạng yếu hoặc vào giờ cao điểm; cải thiện độ ổn định chung.
 
 ### Update Notes (EN)
-Fix issue where the Next button was not recognized on smaller screen resolutions (1280x720); fix unstable network timeouts that could prevent scanning or deploying troops; general stability improvements.
+Optimize data transfer speed for more reliable troop scanning and deployment on slow or peak-hour connections; general stability improvements.
