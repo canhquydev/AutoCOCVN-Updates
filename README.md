@@ -1,10 +1,10 @@
 # AutoCOCVN Official OTA Update Repository
 
-- **Latest Version**: `v7.0.4`
-- **Updated At**: `2027-01-01 15:26:55`
+- **Latest Version**: `v7.0.5`
+- **Updated At**: `2027-01-01 18:49:41`
 
 ### Nội dung cập nhật (VI)
-Cập nhật nhận diện nút nhận thưởng thẻ sau trận; cải thiện độ ổn định.
+Sửa lỗi nhận diện mở thẻ; fix lỗi sử dụng bình hồi sinh tướng.
 
 ### Update Notes (EN)
-Update post-battle card reward button detection; stability improvements.
+Fix card opening detection; fix hero revive spell usage.
