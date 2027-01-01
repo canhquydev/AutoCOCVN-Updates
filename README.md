@@ -1,10 +1,10 @@
 # AutoCOCVN Official OTA Update Repository
 
-- **Latest Version**: `v7.0.2`
-- **Updated At**: `2026-12-31 21:00:06`
+- **Latest Version**: `v7.0.3`
+- **Updated At**: `2027-01-01 12:56:11`
 
 ### Nội dung cập nhật (VI)
-Tối ưu tốc độ truyền dữ liệu giúp quét và thả lính ổn định hơn khi mạng yếu hoặc vào giờ cao điểm; cải thiện độ ổn định chung.
+Sửa lỗi hiển thị mục bản quyền bị che trên cửa sổ kích thước nhỏ; khắc phục lỗi gián đoạn phiên khi mạng chập chờn trong lúc vào trận; cải thiện độ ổn định.
 
 ### Update Notes (EN)
-Optimize data transfer speed for more reliable troop scanning and deployment on slow or peak-hour connections; general stability improvements.
+Fix license badge clipping on smaller windows; fix false session interruption during unstable connections when starting battles; general stability improvements.
